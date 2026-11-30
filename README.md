@@ -10,6 +10,12 @@ Recharts and Playwright provide the warehouse operations interface.
 - Hosted UI: https://aeonscan-wms-frontend.vercel.app
 - Hosted API: https://aeonscan-wms-api-1910saad.onrender.com
 
+## Project Documentation
+
+- [Design Documentation](./DESIGN.md)
+- [AI Usage Declaration](./AI_USAGE.md)
+- [Backend Setup and Documentation](https://github.com/1910Saad/aeonscan-wms-backend/blob/main/README.md)
+
 ## Local UI setup
 
 Requires Node.js and npm. From this directory:
@@ -44,7 +50,7 @@ npm start
 The backend is delivered separately. Clone its repository after it is created:
 
 ```powershell
-git clone https://github.com/<OWNER>/aeonscan-wms-backend.git
+git clone https://github.com/1910/aeonscan-wms-backend.git
 Set-Location aeonscan-wms-backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
