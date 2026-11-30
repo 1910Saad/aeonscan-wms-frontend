@@ -106,5 +106,6 @@ If a date has no stored record, the API can return fewer than seven points.
 - The original Phase 1 SQLite database was migrated before the custom user
   model. Existing data needs a deliberate migration plan; Phase 2's custom
   user schema should be initialized with a fresh evaluation `SQLITE_PATH`.
-- No cloud deployment, hosted URL or public repository is part of the current
-  deliverable.
+- The current hosted service URLs and public repository links are listed in
+  the project README; this document describes application architecture rather
+  than deployment operations.

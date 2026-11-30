@@ -5,10 +5,10 @@ Recharts and Playwright provide the warehouse operations interface.
 
 ## Assessment links
 
-- Frontend repository: `https://github.com/<OWNER>/aeonscan-wms-frontend` (not created yet)
-- Backend repository: `https://github.com/<OWNER>/aeonscan-wms-backend` (not created yet)
-- Hosted UI: `https://<frontend-host>` (not deployed)
-- Hosted API: `https://<backend-host>` (not deployed)
+- Frontend repository: https://github.com/1910Saad/aeonscan-wms-frontend
+- Backend repository: https://github.com/1910Saad/aeonscan-wms-backend
+- Hosted UI: https://aeonscan-wms-frontend.vercel.app
+- Hosted API: https://aeonscan-wms-api-1910saad.onrender.com
 
 ## Local UI setup
 
@@ -142,15 +142,24 @@ temporary environment-only account passwords:
 - Frontend lint and production build passed.
 - Mocked Chromium suite: **9 passed**.
 - Live browser-to-Django Chromium suite: **4 passed**.
+- Deployed browser smoke: UI loaded successfully, API health returned **200**,
+  and the unauthenticated warehouse-map request returned **401** as expected.
+- The complete mocked Chromium JSON report is saved locally as
+  `playwright-report.json`; it contains all nine test names, statuses, empty
+  error lists, Chromium project details and execution timing. It is ignored by
+  Git as generated test output.
 - `npm install --dry-run --ignore-scripts --no-audit --no-fund` resolved
   successfully. Dependencies were already installed; no manifest was changed.
 
-No hosted deployment or GitHub repository has been created. The live test
-database and temporary service processes were local and disposable.
+The authenticated live integration suite was run against the local Django
+service. Authenticated workflows against the hosted API were not run because
+hosted evaluation credentials were unavailable. The local test database and
+temporary service processes were disposable.
 
 ## Known limitations
 
-- Hosted URLs and GitHub repository URLs are placeholders until provisioned.
+- The deployed-service smoke check does not verify authenticated hosted
+  workflows; the local live integration suite covers those flows.
 - Shuttle status and battery are synthetic seeded values; no physical shuttle
   telemetry/control integration exists.
 - Historical occupancy is synthetic seed data, not an external event stream.

@@ -26,10 +26,19 @@ were not added to source or documentation.
 - Frontend `npm run build`: passed.
 - Mocked Chromium Playwright suite: **9 passed**.
 - Live Chromium browser-to-Django integration suite: **4 passed**.
+- Deployed Chromium smoke check: UI loaded, API health returned **200**, and
+  an unauthenticated warehouse-map request returned **401** as expected.
+- The saved Playwright JSON report records nine passed Chromium tests, zero
+  failures, zero skipped tests, zero flaky tests, and an execution duration of
+  approximately 16.8 seconds.
 - npm dependency resolution dry run: passed.
-- Local secret-pattern scan found no private-key markers or literal
-  `EVAL_*_PASSWORD` assignments in scanned source/document files.
+- Tracked-source scan found no private-key markers, embedded URL credentials
+  or AWS access-key patterns. Local `.env` files and generated test/database
+  files are ignored by Git.
 
-The workspace is not a Git repository, so Git-tracked-file status could not be
-verified. No GitHub repositories or hosted deployments were created. Their
-URLs remain placeholders in the UI README.
+The frontend and backend are separate public GitHub repositories, and their
+local `main` HEADs match their respective `origin/main` branches. The hosted
+UI and API are reachable; their URLs are listed in the UI README. Authenticated
+workflows were not exercised against the hosted API because hosted evaluation
+credentials were unavailable. The four live integration tests were run
+against the local Django service.
