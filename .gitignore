@@ -1,0 +1,54 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Vite cache
+.vite/
+.cache/
+
+# Playwright output
+playwright-report*.json
+*-playwright-report.json
+playwright-report/
+test-results/
+blob-report/
+
+# Local databases
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.db
+
+# Python caches and virtual environments
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+*.pyo
+
+# Logs and coverage output
+logs/
+*.log
+coverage/
+coverage.xml
+.coverage
+.coverage.*
+
+# OS and editor files
+.DS_Store
+Desktop.ini
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
